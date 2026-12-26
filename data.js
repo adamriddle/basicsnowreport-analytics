@@ -1,6 +1,6 @@
 // Gets the numbers. Google Analytics gives them only to someone signed in to a Google account that may see this site's
 // numbers, so the page itself holds none. At any other address it shows made-up ones, for working on the design.
-const CLIENT = '', PROPERTY = '571626402';
+const CLIENT = '1032879609409-m6nlvaomvimf02tcmgmj1kcbobn37i1n.apps.googleusercontent.com', PROPERTY = '571626402';
 const SAMPLE = location.hostname !== 'analytics.basicsnowreport.com';
 const SCOPE = 'https://www.googleapis.com/auth/analytics.readonly';
 let token = null;
